@@ -13,7 +13,7 @@ app.get('/',(req,res)=>{
     res.send("hello ")
 })
 
-mongoose.connect("mongodb+srv://gelanterefego_db_user:terefe1451%40@gelan.gc47xac.mongodb.net/?appName=Gelan")
+mongoose.connect(process.env.MONGO_URI)
 .then(()=>{console.log("connectes to database!") 
 app.listen(5000, () => {
     console.log('helloworld');
